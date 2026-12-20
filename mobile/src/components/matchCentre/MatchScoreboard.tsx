@@ -47,10 +47,10 @@ function Side({ name, color, badge }: { name: string; color: string; badge: stri
 const styles = StyleSheet.create({
   card: { borderRadius: 20, overflow: 'hidden', padding: 16, paddingTop: 14, backgroundColor: '#0E1216', borderWidth: 1, borderColor: 'rgba(255,255,255,0.08)', alignItems: 'center' },
   pill: { flexDirection: 'row', alignItems: 'center', gap: 6, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 4, backgroundColor: 'rgba(255,255,255,0.08)' },
-  pillLive: { backgroundColor: 'rgba(255,59,74,0.15)' },
+  pillLive: { backgroundColor: 'rgba(255,255,255,0.14)', borderWidth: 1, borderColor: LIVE_RED },
   dot: { width: 8, height: 8, borderRadius: 4, backgroundColor: LIVE_RED },
   pillText: { color: 'rgba(242,245,247,0.8)', fontFamily: FONTS.display, fontSize: 15, letterSpacing: 1.5 },
-  pillTextLive: { color: LIVE_RED },
+  pillTextLive: { color: '#FFFFFF', fontSize: 18 },
   row: { flexDirection: 'row', alignItems: 'center', marginTop: 12, width: '100%' },
   side: { flex: 1, alignItems: 'center', gap: 6 },
   name: { color: '#F2F5F7', fontFamily: FONTS.display, fontSize: 16, lineHeight: 17, textAlign: 'center' },
