@@ -29,7 +29,7 @@ describe("FX Service", () => {
       await getFX(req);
 
       expect(mockFetch).toHaveBeenCalledWith(
-        "https://api.exchangerate.host/convert?from=GBP&to=EUR"
+        "https://allratestoday.com/api/compat/exchangerate-host/convert?from=GBP&to=EUR"
       );
     });
 
@@ -50,7 +50,7 @@ describe("FX Service", () => {
       await getFX(req);
 
       expect(mockFetch).toHaveBeenCalledWith(
-        "https://api.exchangerate.host/convert?from=USD&to=GBP"
+        "https://allratestoday.com/api/compat/exchangerate-host/convert?from=USD&to=GBP"
       );
     });
 
@@ -121,7 +121,7 @@ describe("FX Service", () => {
       await getFX(req);
 
       expect(mockFetch).toHaveBeenCalledWith(
-        "https://api.exchangerate.host/convert?from=CAD&to=EUR"
+        "https://allratestoday.com/api/compat/exchangerate-host/convert?from=CAD&to=EUR"
       );
     });
 
@@ -142,7 +142,7 @@ describe("FX Service", () => {
       await getFX(req);
 
       expect(mockFetch).toHaveBeenCalledWith(
-        "https://api.exchangerate.host/convert?from=GBP&to=CHF"
+        "https://allratestoday.com/api/compat/exchangerate-host/convert?from=GBP&to=CHF"
       );
     });
 
@@ -167,7 +167,7 @@ describe("FX Service", () => {
         await getFX(req);
 
         expect(mockFetch).toHaveBeenCalledWith(
-          `https://api.exchangerate.host/convert?from=${pair.from}&to=${pair.to}`
+          `https://allratestoday.com/api/compat/exchangerate-host/convert?from=${pair.from}&to=${pair.to}`
         );
       }
     });
@@ -245,7 +245,7 @@ describe("FX Service", () => {
       await getFX(req);
 
       expect(mockFetch).toHaveBeenCalledWith(
-        "https://api.exchangerate.host/convert?from=GBP&to=EUR"
+        "https://allratestoday.com/api/compat/exchangerate-host/convert?from=GBP&to=EUR"
       );
     });
 

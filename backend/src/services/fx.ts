@@ -4,7 +4,7 @@ export const getFX = async (req: any) => {
   const to = u.searchParams.get('to') || 'EUR';
 
   const r = await fetch(
-    `https://api.exchangerate.host/convert?from=${from}&to=${to}`
+    `https://allratestoday.com/api/compat/exchangerate-host/convert?from=${from}&to=${to}`
   );
 
   return new Response(await r.text(), {
